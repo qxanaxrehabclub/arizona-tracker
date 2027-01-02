@@ -1,3 +1,5 @@
+> **Актуальная версия — [TraceLog.Lua 1.0](https://github.com/syzovsk/TraceLog.Lua).** [Скачать клиент](https://tracelog.space/downloads/TraceLog.lua) · [Открыть кабинет](https://tracelog.space/cabinet)
+
 <div align="center">
 
 ![Ночной Лос-Сантос](./sunset.webp)
